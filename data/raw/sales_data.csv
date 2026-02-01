@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,product_id,category,quantity,total_amount
+1001,2024-01-10,C101,P01,Electronics,1,1200
+1002,2024-01-15,C102,P02,Clothing,2,180
+1003,2024-02-05,C103,P03,Books,3,90
+1004,2024-03-18,C101,P01,Electronics,1,1200
+1005,2024-04-02,C104,P04,Home,2,450
+1006,2024-05-21,C105,P05,Sports,1,700
+1007,2024-06-11,C106,P02,Clothing,3,270
+1008,2024-07-09,C107,P06,Electronics,1,1500
+1009,2024-08-19,C108,P03,Books,2,60
+1010,2024-11-25,C109,P07,Electronics,1,1800
